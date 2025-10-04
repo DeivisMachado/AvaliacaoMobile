@@ -28,10 +28,7 @@ export default function GerenciamentoScreen() {
   const colorScheme = useColorScheme();
   const colors = colorScheme === 'dark' ? Colors.dark : Colors.light;
 
-  const [bens, setBens] = useState<Bem[]>([
-    { id: '1', nome: 'Notebook Dell', descricao: 'Processador i7, 16GB RAM', valor: '4500.00' },
-    { id: '2', nome: 'Cadeira de Escritório', descricao: 'Ergonômica, cor preta', valor: '800.00' },
-  ]);
+  const [bens, setBens] = useState<Bem[]>([]);
 
   const [nome, setNome] = useState('');
   const [descricao, setDescricao] = useState('');
